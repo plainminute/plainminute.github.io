@@ -1,0 +1,72 @@
+:root {
+  --ink: #1c1d1f;
+  --muted: #5d6168;
+  --line: #e3e4e7;
+  --paper: #ffffff;
+  --soft: #f5f6f7;
+  --world: #1f5fbf;
+  --science: #13805b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e9eaec;
+    --muted: #a3a7ae;
+    --line: #2e3136;
+    --paper: #131416;
+    --soft: #1c1e21;
+    --world: #7aa8f0;
+    --science: #5cc59d;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+a { color: var(--world); }
+.top, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 800; font-size: 22px; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
+.brand span { color: var(--world); }
+.top nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+main { padding-top: 24px; padding-bottom: 40px; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 21px; margin: 34px 0 10px; }
+h3 { font-size: 18px; margin: 28px 0 8px; }
+h1 + p em { color: var(--muted); font-style: normal; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.edition {
+  display: inline-block; margin: 0 0 10px; padding: 2px 10px; border-radius: 99px;
+  font-size: 13px; font-weight: 600; color: #fff; background: var(--world);
+}
+.brief.science .edition { background: var(--science); }
+.brief.science a { color: var(--science); }
+/* The Sources list is long: make it compact. */
+h3#sources ~ ul { font-size: 15px; line-height: 1.5; color: var(--muted); }
+.back { margin-top: 36px; }
+.lede { font-size: 19px; color: var(--muted); margin-top: 0; }
+.latest { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 8px; }
+@media (max-width: 520px) { .latest { grid-template-columns: 1fr; } }
+.card {
+  display: block; padding: 16px 18px; border-radius: 12px; text-decoration: none;
+  background: var(--soft); border-left: 5px solid var(--world); color: var(--ink);
+}
+.card.sci { border-left-color: var(--science); }
+.card span { display: block; font-size: 14px; color: var(--muted); }
+.card strong { font-size: 18px; }
+.archive { list-style: none; padding: 0; }
+.archive li { padding: 8px 0; border-bottom: 1px solid var(--line); margin: 0; }
+.tag {
+  display: inline-block; min-width: 70px; text-align: center; font-size: 12px; font-weight: 700;
+  padding: 1px 8px; border-radius: 99px; margin-right: 8px; color: #fff; background: var(--world);
+}
+.tag.sci { background: var(--science); }
+footer { border-top: 1px solid var(--line); padding-top: 14px; padding-bottom: 30px; color: var(--muted); font-size: 14px; }

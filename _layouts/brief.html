@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="brief {{ page.edition }}">
+  <p class="edition">{% if page.edition == "science" %}Science edition{% else %}World edition{% endif %}</p>
+{{ content }}
+  <p class="back"><a href="{{ site.baseurl }}/">&larr; All briefs</a></p>
+</article>

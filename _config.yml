@@ -1,0 +1,8 @@
+title: PlainMinute
+description: The world's biggest stories in a 5-minute read, every morning, plus science news every evening. Every brief links its sources.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+exclude:
+  - README.md
